@@ -1,16 +1,12 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/header.svg" alt="OCYRN" width="100%">
+</p>
 
-<!--
-**ocyrn/ocyrn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+<table align="center"><tr><td>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/orbit-light.gif">
+  <img src="./assets/orbit-dark.gif" width="240" alt="">
+</picture>
+</td></tr></table>
+</div>
